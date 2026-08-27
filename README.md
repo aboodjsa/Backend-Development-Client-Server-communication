@@ -88,7 +88,3 @@ Folder Structure
 .
 ├── server.js
 ├── README.md
-
-
-Author
-Backend checkpoint project for learning RESTful APIs with raw Node.js
